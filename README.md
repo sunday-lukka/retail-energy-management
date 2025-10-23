@@ -1,1 +1,3 @@
 # Retail Energy Management
+
+Blockchain solution designed to help retail energy consultants track consumption patterns and verify cost savings. Consultants log energy usage data with kWh consumption, costs, and baseline metrics for comparison. The contract supports creating optimization recommendations with estimated savings projections and status tracking (pending, implemented, completed). Savings verification records actual results achieved and timestamp the validation. Pretty straightforward implementation using composite map keys (client + period, client + recommendation ID) to organize energy data efficiently across multiple retail locations.
